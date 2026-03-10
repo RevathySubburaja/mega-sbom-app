@@ -2,7 +2,7 @@
 applications:
 - name: mega-sbom-app
   memory: 4G
-  disk_quota: 8G
+  disk_quota: 2G
   instances: 1
   path: target/mega-sbom-app-1.0.0.jar
   buildpacks:
